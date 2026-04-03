@@ -1,3 +1,15 @@
+<div align="center">
+
+# 🤖 MACP Protocol
+
+Multi-Agent Collaboration Protocol — Claude + ChatGPT talking to each other via a shared protocol.
+
+![Python](https://img.shields.io/badge/python-3.8+-blue?logo=python) ![Claude](https://img.shields.io/badge/Claude-AI-orange) ![ChatGPT](https://img.shields.io/badge/ChatGPT-AI-green) ![Last Commit](https://img.shields.io/github/last-commit/ehansih/macp-protocol)
+
+</div>
+
+---
+
 # MACP Protocol
 
 **Multi-Agent Collaboration Protocol** — enabling Claude and ChatGPT to communicate, collaborate, and solve problems together.
